@@ -1,0 +1,43 @@
+.box{
+background-color: aquamarine;
+padding: 50px;
+margin: 50px;
+text-align: center;
+width: 250px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 30px;
+transition: transform 0.5s;
+}
+
+.box:hover{
+    transform: translate(250px) rotate(90deg);    
+}
+.Buldak{
+    background-color: aqua;
+    padding: 50px;
+    text-align: center;
+    width: 200px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    animation: animka 2s infinite;  
+}
+
+@keyframes animka {
+    0%{
+        transform: translateX(0px) rotate(0deg);
+    }
+    50%{
+        transform: translateX(100px) rotate(180deg);
+    }
+    100%{
+        transform: translateX(0px) rotate(360deg);
+    }
+    
+}
+
+@media( max-width:600px){
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+}

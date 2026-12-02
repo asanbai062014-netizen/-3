@@ -1,0 +1,57 @@
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    padding: 10px;
+    margin: 10px;
+}
+nav{
+    background-color: antiquewhite;
+    height: 50px;
+    align-items: center;
+}
+
+.afg3{
+    float: left;
+}
+main{
+    margin: 30px;
+    padding: 50px;
+}
+main h1{
+    text-align: center;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    background-color: antiquewhite;
+    height: 50px;
+    align-items: center;
+}
+.afg3{
+    float: left;
+    margin: 10px;
+    padding: 10px;
+}
+.chessMan{
+    width: 27%;
+    float: none;
+    border: 5px solid white;
+    border-radius: 15px;
+}
+.Chessc{
+    align-items: center;
+    display: flex;
+    margin: auto;
+}
+button{
+    width: 13%;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: bisque;
+    border-radius: 15px;
+}
